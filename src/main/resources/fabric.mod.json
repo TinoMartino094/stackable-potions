@@ -3,13 +3,13 @@
 	"id": "stackable-potions",
 	"version": "${version}",
 	"name": "Stackable Potions",
-	"description": "A server-side utility that makes all potions stackable up to 16. Perfect for survival efficiency, it automatically patches existing inventories and handles new items via a clean mixin architecture without requiring client-side installation.",
+	"description": "A versatile utility that makes all potions stackable up to 16. Designed for survival efficiency, it works in single-player worlds and as a client-optional server-side mod, patching inventories automatically via a clean mixin architecture.",
 	"authors": [
 		"TinoMartino"
 	],
 	"license": "MIT",
 	"icon": "assets/stackable-potions/icon.png",
-	"environment": "server",
+	"environment": "*",
 	"entrypoints": {
 		"main": [
 			"com.tino.potions.StackablePotions"
