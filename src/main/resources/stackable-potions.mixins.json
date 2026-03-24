@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.tino.potions.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"server": [
+		"MixinInventory"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

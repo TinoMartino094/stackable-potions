@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "stackable-potions",
+	"version": "${version}",
+	"name": "Stackable Potions",
+	"description": "A server-side utility that makes all potions stackable up to 16. Perfect for survival efficiency, it automatically patches existing inventories and handles new items via a clean mixin architecture without requiring client-side installation.",
+	"authors": [
+		"TinoMartino"
+	],
+	"license": "MIT",
+	"icon": "assets/stackable-potions/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"com.tino.potions.StackablePotions"
+		]
+	},
+	"mixins": [
+		"stackable-potions.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"custom": {
+		"fabric-api:client-optional": true
+	}
+}
